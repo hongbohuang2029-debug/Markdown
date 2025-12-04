@@ -2,7 +2,7 @@
 | --- | --- |
 | Header | `# text ` | 
 | Navigation | Links in a table |
-| Subheader | ` \## subtteader ` | 
+| Subheader | ` ## subtteader ` | 
 | Section | `### section title ` | 
 | Image | `![text](link)` | 
 | Text | `text...` | 
